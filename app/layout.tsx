@@ -15,7 +15,16 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <Link href="/">A11yRemedy test</Link>
         </header>
         <main id="content" className="site-content">{children}</main>
-        <footer className="site-footer">© Oktohut</footer>
+        <footer className="site-footer">
+          <nav aria-label="Test pages">
+            <Link href="/lab-media">Lab: Our story in video</Link>{" "}
+            <Link href="/lab-music">Lab: Music in the café</Link>{" "}
+            <Link href="/lab-checkout">Lab: Checkout</Link>{" "}
+            <Link href="/lab-shop">Lab: Shop</Link>{" "}
+            <Link href="/lab-gallery">Lab: Gallery</Link>
+          </nav>
+          © Oktohut
+        </footer>
       </body>
     </html>
   );
